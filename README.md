@@ -2,7 +2,7 @@
 
 ## 1. Business Context
 Problem:
-Insurance fraud is a significant challenge in South Africa’s financial services sector. The South African Insurance Association (SAIA) estimates that fraudulent and dishonest claims cost the industry billions of rand each year. Manual review processes remain common, placing heavy pressure on claims teams and making it difficult to detect fraud quickly and consistently.
+Insurance fraud is a significant challenge in the financial services sector. Manual review processes remain common, placing heavy pressure on claims teams and making it difficult to detect fraud quickly and consistently.
 
 Impact:
 
